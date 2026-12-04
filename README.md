@@ -14,11 +14,11 @@ Aplicación móvil administrativa para **TRECE BARRIO S.A.S.** (Medellín, Colom
 
 | Integrante | Rol / Módulo | Rama asignada | Carpeta de trabajo |
 | :--- | :--- | :--- | :--- |
-| **1 (Líder)** | Base, Navegación, Auth (Login) & Dashboard Gerencial | `feature/auth-dashboard` (ya integrada en `develop`) | `lib/core/`, `lib/shared/`, `lib/features/auth/`, `lib/features/dashboard/` |
-| **2** | Ventas (detalle en fila), Pedidos (estado directo) & Devoluciones | `feature/ventas-pedidos` | `lib/features/sales/`, `lib/features/orders/`, `lib/features/returns/` |
-| **3** | Inventario de SKUs, Productos y Categorías (1:N) | `feature/inventario-catalogo` | `lib/features/inventory/` |
-| **4** | Entradas desde Talleres, Tallas (cm) & Colores (paleta HEX) | `feature/entradas-atributos` | `lib/features/entries/`, `lib/features/sizes/`, `lib/features/colors/` |
-| **5** | Clientes (CRM), Usuarios, Roles (modal permisos), Empleados & Analítica | `feature/crm-gobierno` | `lib/features/crm/`, `lib/features/users/`, `lib/features/roles/`, `lib/features/employees/`, `lib/features/analytics/` |
+| **Líder (Creador del repo)** | Base, Navegación, Auth (Login) & Dashboard Gerencial | `develop` / `main` (base ya integrada) | `lib/core/`, `lib/shared/`, `lib/features/auth/`, `lib/features/dashboard/` |
+| **Deimer** | Ventas (detalle en fila), Pedidos (estado directo) & Devoluciones | `feature/ventas-pedidos` | `lib/features/sales/`, `lib/features/orders/`, `lib/features/returns/` |
+| **Esteban** | Inventario de SKUs, Productos y Categorías (1:N) | `feature/inventario-catalogo` | `lib/features/inventory/` |
+| **Jose** | Entradas desde Talleres, Tallas (`cm`) & Colores (paleta HEX) | `feature/entradas-atributos` | `lib/features/entries/`, `lib/features/sizes/`, `lib/features/colors/` |
+| **Jonathan** | Clientes (CRM), Usuarios, Roles (modal permisos), Empleados & Analítica | `feature/crm-gobierno` | `lib/features/crm/`, `lib/features/users/`, `lib/features/roles/`, `lib/features/employees/`, `lib/features/analytics/` |
 
 ---
 
@@ -30,11 +30,13 @@ Aplicación móvil administrativa para **TRECE BARRIO S.A.S.** (Medellín, Colom
    cd trece-os-movil
    git checkout develop
    git pull origin develop
+   flutter pub get
    ```
 
-2. Crear su rama `feature/*` desde `develop`:
+2. Crear su rama `feature/*` desde `develop` (según la tabla de arriba):
    ```bash
-   git checkout -b feature/mi-modulo
+   # Ejemplo para Deimer:
+   git checkout -b feature/ventas-pedidos
    ```
 
 3. Trabajar **solo dentro de su carpeta asignada**, verificar que no haya errores y hacer commits:
@@ -45,7 +47,7 @@ Aplicación móvil administrativa para **TRECE BARRIO S.A.S.** (Medellín, Colom
    git push -u origin feature/mi-modulo
    ```
 
-4. Abrir un **Pull Request (PR)** en GitHub hacia la rama `develop` para que el líder lo apruebe y fusione.
+4. Abrir un **Pull Request (PR)** en GitHub hacia la rama **`develop`** para que el líder lo revise y fusione.
 
 ---
 
