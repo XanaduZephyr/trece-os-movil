@@ -32,8 +32,9 @@ class AppRouter {
       case '/inventario':
         return const InventoryPage();
       case '/productos':
-      case '/categorias':
         return const ProductsPage();
+      case '/categorias':
+        return const ProductsPage(pestanaInicial: 1);
       case '/entradas':
         return const EntriesPage();
       case '/tallas':
